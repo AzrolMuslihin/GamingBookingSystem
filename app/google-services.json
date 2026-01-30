@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "663790258016",
+    "firebase_url": "https://gamingbookingsystem-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "gamingbookingsystem",
+    "storage_bucket": "gamingbookingsystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663790258016:android:e649ab38920dac0a7a4005",
+        "android_client_info": {
+          "package_name": "com.example.gamingbookingsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8VetgMlosFqpZBDO4IdsTB03iN1wyhQU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
